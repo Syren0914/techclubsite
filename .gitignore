@@ -5,3 +5,4 @@ streamlit_calendar\__pycache__
 pages\__pycache__
 __pycache__
 .streamlit\secrets.toml
+node_modules
