@@ -6,3 +6,4 @@ pages/__pycache__
 __pycache__
 .streamlit/secrets.toml
 streamlit_calendar/frontend/node_modules/
+node_modules
